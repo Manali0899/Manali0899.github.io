@@ -35,7 +35,7 @@ const PROJECTS = [
     gradient: "linear-gradient(135deg, #0f2027, #2c5364)",
     desc: "A streaming pipeline that scores events as they arrive and flags unusual activity, with APIs for querying alerts. In progress.",
     tags: ["Python", "Streaming", "REST APIs"],
-    code: "https://github.com/Manali0899/realtime-anomaly-detection",
+    code: "https://github.com/Manali0899/realtime-anomaly-detection/blob/main/README.md",
   },
   {
     title: "Algorithm Visualizer",
@@ -54,7 +54,7 @@ const PROJECTS = [
     gradient: "linear-gradient(135deg, #7b1e3a, #c0476a)",
     desc: "Power BI dashboard comparing hospital performance, patient recovery and treatment cost, with KPIs built in DAX on simulated data.",
     tags: ["Power BI", "DAX", "Power Query"],
-    code: "https://github.com/Manali0899/AcuMedica-Medical-Performance-Dashboard",
+    code: "https://github.com/Manali0899/AcuMedica-Medical-Performance-Dashboard/blob/main/README.md",
   },
   {
     title: "Financial Fraud Intelligence Dashboard",
@@ -63,7 +63,7 @@ const PROJECTS = [
     gradient: "linear-gradient(135deg, #134e5e, #3a9d7a)",
     desc: "Power BI dashboard for spotting suspicious transactions and fraud patterns.",
     tags: ["Power BI", "Data Analysis"],
-    code: "https://github.com/Manali0899/Financial_Fraud_Intelligence",
+    code: "https://github.com/Manali0899/Financial_Fraud_Intelligence/blob/main/README.md",
   },
 ];
 
